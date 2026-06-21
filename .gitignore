@@ -1,0 +1,23 @@
+# Python / Backend
+venv/
+__pycache__/
+*.pyc
+.env
+backend/uploads/
+backend/ml/runs/
+backend/dataset/
+backend/yolov8n-seg.pt
+
+# Node / Frontend
+node_modules/
+dist/
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+.metadata/
+
+data/
+
+*.zip
